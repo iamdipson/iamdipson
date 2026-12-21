@@ -1,6 +1,7 @@
-Founding Engineer @ MyPeps
+Software Engineer
 
-Python, Java, Rust
+Prev @ MyPeps, iVisa, University of Arizona
 
-* 📧 [Email me](mailto:dkc04@arizona.edu)
-* 💼 [LinkedIn Profile](https://linkedin.com/in/dipsonkc)
+- 🌐 [Portfolio](https://iamdipson.github.io/)
+- 📧 [Email](mailto:kcdipson18@gmail.com)
+- 💼 [LinkedIn](https://linkedin.com/in/dipsonkc)
